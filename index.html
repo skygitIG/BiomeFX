@@ -10,18 +10,34 @@
         rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="https://use.typekit.net/nao1bhv.css">
+    <style>
+        .max-w {
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+            /* padding: 0 1.5rem; */
+        }
+        .d-flex{
+            display: flex;
+        }
+        .justify-sb{
+            justify-content: space-between;
+        }
+    </style>
 </head>
 
 <body>
 
     <!-- NAV -->
     <nav>
-        <a class="logo" href="#">
+        <div class="max-w d-flex justify-sb">
+            <a class="logo" href="#">
             
                 <img src="images/logo.svg" alt="">
             
         </a>
         <a class="btn" href="#get-kit">Get Test Kit Now</a>
+        </div>
     </nav>
 
     <!-- HERO -->
@@ -37,7 +53,7 @@
             <a class="btn btn-outline" href="#why">Only 100 Codes Available, don’t miss out.
             </a>
         </div>
-        <div class="hero-img-wrap">
+        <div class="hero-img-wrap max-w" style="margin-top: 2rem;margin-bottom: 2rem;">
             <img src="images/BiomeFX-product.png" alt="Happy traveler with BiomeFx kit" />
             <!-- <div class="hero-img-card">
                 <span class="dot"></span> Results in just 2 weeks
@@ -100,7 +116,7 @@
     </section>
 
     <!-- CTA BANNER -->
-    <div class="cta-banner reveal">
+    <div class="cta-banner reveal max-w" style="margin-top: 2rem;margin-bottom: 2rem;">
         <div class="cta-text">
             <div class="cta-logos">
                 <img src="images/hotels-logo-ff.svg" alt="">
